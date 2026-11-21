@@ -1,0 +1,338 @@
+% =====================================================================
+% Part (c): Work Breakdown Structure, Schedule and Budget
+% Add these two lines to the preamble of main.tex (before \begin{document}):
+%     \usepackage{longtable}
+%     \usepackage{pgfgantt}
+% Then paste this file just before \end{document}, or save it in Overleaf
+% as part-c-planning.tex and put \input{part-c-planning} before \end{document}.
+% =====================================================================
+\clearpage
+\section{Work Breakdown Structure, Schedule and Budget}
+
+The planning baseline for the project (version 1.0) was frozen on Day~3 and is held in the editable workbook \texttt{SPM\_Schedule\_and\_Budget.xlsx}, which accompanies this report. The workbook contains the work breakdown structure, the dependency-driven schedule with its Gantt chart, the itemised budget with contingency, and a day-by-day cash-flow tracker. The tables and chart in this section are taken directly from that workbook.
+
+\subsection{Work Breakdown Structure}
+The work breakdown structure is deliverable-based. Each of the thirteen work packages ends in a named deliverable with an acceptance criterion, and each is divided into activities that are scheduled individually in Section~\ref{sec:schedule}. Eleven packages produce parts of the website or its handover, while work packages~12 and~13 cover project monitoring and closure, which the examination also requires.
+
+\begin{small}
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}p{1cm}p{5.2cm}p{9.2cm}@{}}
+\toprule
+\textbf{Code} & \textbf{Work package and activities} & \textbf{Deliverable and acceptance criterion} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Code} & \textbf{Work package and activities} & \textbf{Deliverable and acceptance criterion} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{\textit{Continued on the next page}} \\
+\endfoot
+\bottomrule
+\endlastfoot
+
+\textbf{1} & \textbf{Project Initiation and Approval} & \textbf{Deliverable:} approved project charter and kickoff record. \textbf{Accepted when:} the charter is approved in writing by the lecturer and sponsor and the kickoff notes are saved. \\
+1.1 & \hspace{0.4cm}Finalise charter and obtain approvals & \\
+1.2 & \hspace{0.4cm}Hold kickoff meeting with sponsor & \\
+\addlinespace
+\textbf{2} & \textbf{Requirements and Content Pack} & \textbf{Deliverable:} approved content pack (page list, text, logo, photographs and consent confirmation). \textbf{Accepted when:} the sponsor confirms the content in writing and every photograph has consent. \\
+2.1 & \hspace{0.4cm}Record requirements and agree page list & \\
+2.2 & \hspace{0.4cm}Collect and check content from sponsor & \\
+\addlinespace
+\textbf{3} & \textbf{Planning Baseline} & \textbf{Deliverable:} baseline v1.0, consisting of the stakeholder register, work breakdown structure, schedule, budget, risk register, communication plan and quality criteria. \textbf{Accepted when:} all documents are complete and consistent and the baseline file is saved as \texttt{baseline\_v1.0}. \\
+3.1 & \hspace{0.4cm}Stakeholder register and engagement plan & \\
+3.2 & \hspace{0.4cm}WBS, schedule and budget & \\
+3.3 & \hspace{0.4cm}Risk register, communication plan and quality criteria & \\
+\addlinespace
+\textbf{4} & \textbf{Environment and Hosting} & \textbf{Deliverable:} working repository and free hosting environment. \textbf{Accepted when:} a test page is reachable at the hosting address. \\
+4.1 & \hspace{0.4cm}Create repository and set up free hosting & \\
+\addlinespace
+\textbf{5} & \textbf{Design} & \textbf{Deliverable:} wireframe set covering every page. \textbf{Accepted when:} there is one wireframe per agreed page, kept as dated evidence. \\
+5.1 & \hspace{0.4cm}Draw wireframes for every page & \\
+\addlinespace
+\textbf{6} & \textbf{Build: Home and About} & \textbf{Deliverable:} Home page and About page with a shared layout. \textbf{Accepted when:} the pages are committed and display correctly on phone and computer using approved content. \\
+6.1 & \hspace{0.4cm}Build shared template and Home page & \\
+6.2 & \hspace{0.4cm}Build About page & \\
+\addlinespace
+\textbf{7} & \textbf{Build: Sessions and Contact} & \textbf{Deliverable:} Sessions page with an editable upcoming-sessions block, and Contact page. \textbf{Accepted when:} the block can be edited by following the guide and the contact mechanism test passes. \\
+7.1 & \hspace{0.4cm}Build Sessions page with editable block & \\
+7.2 & \hspace{0.4cm}Build Contact page and test contact mechanism & \\
+\addlinespace
+\textbf{8} & \textbf{Gallery and Optimisation} & \textbf{Deliverable:} Gallery page and an optimised, responsive site. \textbf{Accepted when:} every image is under 200~KB and the layout is correct on two devices. \\
+8.1 & \hspace{0.4cm}Build Gallery page & \\
+8.2 & \hspace{0.4cm}Responsive polish and image optimisation & \\
+\addlinespace
+\textbf{9} & \textbf{Testing and Quality Assurance} & \textbf{Deliverable:} quality assurance record (QA checklist, Lighthouse reports and usability test results). \textbf{Accepted when:} Lighthouse mobile is at least 85, performance at least 80, accessibility at least 90, and there are no broken links. \\
+9.1 & \hspace{0.4cm}Internal QA: links, spelling and two-device mobile test & \\
+9.2 & \hspace{0.4cm}Lighthouse tests and fixes & \\
+9.3 & \hspace{0.4cm}Usability test with chapter members & \\
+\addlinespace
+\textbf{10} & \textbf{Review, Revision and Acceptance} & \textbf{Deliverable:} signed acceptance form. \textbf{Accepted when:} the sponsor approves 100\% of the page content and one revision round has been logged. \\
+10.1 & \hspace{0.4cm}Send review link and collect sponsor feedback & \\
+10.2 & \hspace{0.4cm}Apply one round of revisions & \\
+10.3 & \hspace{0.4cm}Sponsor final review and signed acceptance & \\
+\addlinespace
+\textbf{11} & \textbf{Release and Handover} & \textbf{Deliverable:} released website, one-page update guide and signed handover record. \textbf{Accepted when:} the final version is live and the sponsor can update the sessions block unaided. \\
+11.1 & \hspace{0.4cm}Release final accepted version to live URL & \\
+11.2 & \hspace{0.4cm}Write one-page update guide & \\
+11.3 & \hspace{0.4cm}Final Lighthouse run and quality check & \\
+11.5 & \hspace{0.4cm}Handover meeting and signed handover record & \\
+\addlinespace
+\textbf{12} & \textbf{Monitoring and Reporting} & \textbf{Deliverable:} two progress updates and the issue log. \textbf{Accepted when:} two dated updates compare actual work with the baseline schedule and budget, and the issue log is maintained throughout. \\
+12.1 & \hspace{0.4cm}Progress update 1 (actual versus baseline) & \\
+12.2 & \hspace{0.4cm}Progress update 2 (actual versus baseline) & \\
+12.3 & \hspace{0.4cm}Maintain issue log, risk review and change control & \\
+\addlinespace
+\textbf{13} & \textbf{Closure and Report} & \textbf{Deliverable:} final report, planned-versus-actual budget, lessons learned and archive index. \textbf{Accepted when:} the submission checklist is complete and the evidence folder is dated and indexed. \\
+13.1 & \hspace{0.4cm}Compile planned-versus-actual budget & \\
+13.2 & \hspace{0.4cm}Write lessons learned and archive index & \\
+13.3 & \hspace{0.4cm}Assemble report and evidence folder; submit & \\
+\end{longtable}
+\end{small}
+
+\subsection{Activity Schedule, Dependencies and Milestones}
+\label{sec:schedule}
+The schedule runs from Day~1 to Day~14, with Day~1 corresponding to \projectstart\ and Day~14 to \projectend. Durations are in whole project days. Dependencies are mostly finish-to-start, meaning an activity begins the day after its predecessors finish; the one exception is activity 10.2, which starts on the same day as 10.1 (start-to-start) because revisions are applied as the sponsor's feedback arrives. Milestones have zero duration and fall on the day their last predecessor finishes. Effort is the estimated working hours for the activity, and float is the number of days an activity can slip without delaying final submission.
+
+\begin{small}
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}p{0.9cm}p{5.5cm}p{0.8cm}p{2.3cm}p{0.9cm}p{0.8cm}p{0.9cm}p{0.9cm}@{}}
+\toprule
+\textbf{ID} & \textbf{Activity} & \textbf{Days} & \textbf{Predecessors} & \textbf{Start} & \textbf{End} & \textbf{Float} & \textbf{Hours} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Activity} & \textbf{Days} & \textbf{Predecessors} & \textbf{Start} & \textbf{End} & \textbf{Float} & \textbf{Hours} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{8}{r}{\textit{Continued on the next page}} \\
+\endfoot
+\bottomrule
+\endlastfoot
+1.1 & Finalise charter and obtain approvals & 1 & -- & 1 & 1 & 0 & 4 \\
+1.2 & Hold kickoff meeting with sponsor & 1 & -- & 1 & 1 & 0 & 2 \\
+1.3 & \textit{M1: Initiation complete} & 0 & 1.1, 1.2 & 1 & 1 & 13 & -- \\
+2.1 & Record requirements and agree page list & 1 & 1.2 & 2 & 2 & 1 & 1 \\
+2.2 & Collect and check content from sponsor & 2 & 1.2 & 2 & 3 & 0 & 2 \\
+2.3 & \textit{M2: Content received} & 0 & 2.1, 2.2 & 3 & 3 & 0 & -- \\
+3.1 & Stakeholder register and engagement plan & 1 & 1.1 & 2 & 2 & 0 & 2 \\
+3.2 & WBS, schedule and budget & 2 & 1.1 & 2 & 3 & 0 & 6 \\
+3.3 & Risk register, communication plan and quality criteria & 1 & 3.1 & 3 & 3 & 0 & 3 \\
+3.4 & \textit{M3: Baseline v1.0 frozen} & 0 & 3.2, 3.3 & 3 & 3 & 0 & -- \\
+4.1 & Create repository and set up free hosting & 1 & 3.4 & 4 & 4 & 0 & 2 \\
+5.1 & Draw wireframes for every page & 1 & 2.3, 3.4 & 4 & 4 & 0 & 3 \\
+6.1 & Build shared template and Home page & 1 & 4.1, 5.1 & 5 & 5 & 0 & 5 \\
+6.2 & Build About page & 1 & 6.1 & 6 & 6 & 0 & 3 \\
+7.1 & Build Sessions page with editable block & 1 & 6.1 & 6 & 6 & 0 & 4 \\
+7.2 & Build Contact page and test contact mechanism & 1 & 7.1 & 7 & 7 & 0 & 3 \\
+8.1 & Build Gallery page & 1 & 6.2 & 7 & 7 & 0 & 3 \\
+8.2 & Responsive polish and image optimisation & 1 & 7.2, 8.1 & 8 & 8 & 0 & 3 \\
+8.3 & \textit{M4: All pages built} & 0 & 8.2 & 8 & 8 & 0 & -- \\
+9.1 & Internal QA: links, spelling and two-device test & 1 & 8.3 & 9 & 9 & 0 & 3 \\
+9.2 & Lighthouse tests and fixes & 1 & 8.3 & 9 & 9 & 0 & 2 \\
+9.3 & Usability test with chapter members & 1 & 8.3 & 9 & 9 & 0 & 2 \\
+9.4 & \textit{M5: Testing complete} & 0 & 9.1, 9.2, 9.3 & 9 & 9 & 0 & -- \\
+10.1 & Send review link and collect sponsor feedback & 1 & 9.4 & 10 & 10 & 0 & 1 \\
+10.2 & Apply one round of revisions & 1 & 10.1 (start-to-start) & 10 & 10 & 0 & 3 \\
+10.3 & Sponsor final review and signed acceptance & 1 & 10.2 & 11 & 11 & 0 & 1 \\
+10.4 & \textit{M6: Acceptance signed} & 0 & 10.3 & 11 & 11 & 0 & -- \\
+11.1 & Release final accepted version to live URL & 1 & 10.4 & 12 & 12 & 0 & 1 \\
+11.2 & Write one-page update guide & 1 & 10.4 & 12 & 12 & 1 & 2 \\
+11.3 & Final Lighthouse run and quality check & 1 & 10.4 & 12 & 12 & 0 & 1 \\
+11.4 & \textit{M7: Final version released} & 0 & 11.1, 11.3 & 12 & 12 & 0 & -- \\
+11.5 & Handover meeting and signed handover record & 1 & 11.2, 11.4 & 13 & 13 & 1 & 2 \\
+12.1 & Progress update 1 (actual versus baseline) & 1 & 7.2 & 8 & 8 & 6 & 2 \\
+12.2 & Progress update 2 (actual versus baseline) & 1 & 10.2 & 11 & 11 & 3 & 2 \\
+12.3 & Maintain issue log, risk review and change control & 13 & -- & 1 & 13 & 1 & 6 \\
+13.1 & Compile planned-versus-actual budget & 1 & 11.4 & 13 & 13 & 0 & 2 \\
+13.2 & Write lessons learned and archive index & 1 & 13.1 & 14 & 14 & 0 & 2 \\
+13.3 & Assemble report and evidence folder; submit & 1 & 13.1 & 14 & 14 & 0 & 4 \\
+13.4 & \textit{M8: Final submission} & 0 & 13.2, 13.3 & 14 & 14 & 0 & -- \\
+\end{longtable}
+\end{small}
+
+Total planned effort is 82 hours across the 14 days. Spread over the days on which each activity runs, the heaviest planned workload on any day is 7.5 hours (Days~2, 3, 6 and 9), which is within the limit of 8 hours per day assumed in the workbook, and the lightest days (10 to 13) leave room for revisions and for coordinating around other examination commitments.
+
+The critical path, meaning the chain of activities with zero float, runs from the charter (1.1) through planning (3.2) and the baseline milestone (M3), then through setup and wireframes (4.1, 5.1), the Home, Sessions and Contact pages (6.1, 7.1, 7.2), polishing (8.2), the testing activities (9.1 to 9.3), the review and revision step (10.1, 10.2), acceptance (10.3), release (11.1, 11.3), budget compilation (13.1) and the final report (13.2, 13.3). Because the 14-day window is fixed and almost every step on this path has no float, a delay to any of them can only be absorbed by working extra hours, by reducing optional scope (such as the Gallery page, which is the first item to be deferred) or by overlapping later activities. Each of these responses is recorded in the change-control process if it is needed.
+
+The eight milestones are: M1 initiation complete (Day~1), M2 content received (Day~3), M3 baseline frozen (Day~3), M4 all pages built (Day~8), M5 testing complete (Day~9), M6 acceptance signed (Day~11), M7 final version released (Day~12) and M8 final submission (Day~14).
+
+\clearpage
+\subsection{Gantt Chart}
+The chart below shows the baseline schedule (version 1.0). Light bars are activities, dark bars are work package summaries, diamonds are milestones and arrows are dependencies.
+
+\begin{center}
+\scriptsize
+\begin{ganttchart}[
+  time slot format=simple,
+  x unit=0.5cm,
+  y unit title=0.45cm,
+  y unit chart=0.385cm,
+  title height=1,
+  bar height=0.6,
+  group height=0.5,
+  milestone height=0.7,
+  hgrid,
+  vgrid={*{14}{draw=gray!35, dotted}},
+  title label font=\tiny,
+  bar label font=\tiny,
+  group label font=\tiny\bfseries,
+  milestone label font=\tiny\itshape,
+  bar/.append style={fill=blue!45, draw=blue!60!black},
+  group/.append style={fill=blue!30!black, draw=blue!30!black},
+  milestone/.append style={fill=orange, draw=orange!70!black},
+  link/.style={-latex, thin, black!70}
+]{1}{14}
+\gantttitle{Project day}{14} \\
+\gantttitlelist{1,...,14}{1} \\
+\ganttgroup[name=g1]{1 Initiation and approval}{1}{1} \\
+\ganttbar[name=t1x1]{1.1 Finalise charter}{1}{1} \\
+\ganttbar[name=t1x2]{1.2 Kickoff meeting}{1}{1} \\
+\ganttmilestone[name=t1x3]{M1 Initiation complete}{1} \\
+\ganttgroup[name=g2]{2 Requirements and content}{2}{3} \\
+\ganttbar[name=t2x1]{2.1 Record requirements}{2}{2} \\
+\ganttbar[name=t2x2]{2.2 Collect content}{2}{3} \\
+\ganttmilestone[name=t2x3]{M2 Content received}{3} \\
+\ganttgroup[name=g3]{3 Planning baseline}{2}{3} \\
+\ganttbar[name=t3x1]{3.1 Stakeholders and engagement}{2}{2} \\
+\ganttbar[name=t3x2]{3.2 WBS, schedule, budget}{2}{3} \\
+\ganttbar[name=t3x3]{3.3 Risks, comms, quality}{3}{3} \\
+\ganttmilestone[name=t3x4]{M3 Baseline frozen}{3} \\
+\ganttgroup[name=g4]{4 Environment and hosting}{4}{4} \\
+\ganttbar[name=t4x1]{4.1 Repository and hosting}{4}{4} \\
+\ganttgroup[name=g5]{5 Design}{4}{4} \\
+\ganttbar[name=t5x1]{5.1 Wireframes}{4}{4} \\
+\ganttgroup[name=g6]{6 Build: Home and About}{5}{6} \\
+\ganttbar[name=t6x1]{6.1 Template and Home page}{5}{5} \\
+\ganttbar[name=t6x2]{6.2 About page}{6}{6} \\
+\ganttgroup[name=g7]{7 Build: Sessions and Contact}{6}{7} \\
+\ganttbar[name=t7x1]{7.1 Sessions page}{6}{6} \\
+\ganttbar[name=t7x2]{7.2 Contact page and test}{7}{7} \\
+\ganttgroup[name=g8]{8 Gallery and optimisation}{7}{8} \\
+\ganttbar[name=t8x1]{8.1 Gallery page}{7}{7} \\
+\ganttbar[name=t8x2]{8.2 Responsive polish}{8}{8} \\
+\ganttmilestone[name=t8x3]{M4 All pages built}{8} \\
+\ganttgroup[name=g9]{9 Testing and QA}{9}{9} \\
+\ganttbar[name=t9x1]{9.1 Internal QA}{9}{9} \\
+\ganttbar[name=t9x2]{9.2 Lighthouse tests}{9}{9} \\
+\ganttbar[name=t9x3]{9.3 Usability test}{9}{9} \\
+\ganttmilestone[name=t9x4]{M5 Testing complete}{9} \\
+\ganttgroup[name=g10]{10 Review and acceptance}{10}{11} \\
+\ganttbar[name=t10x1]{10.1 Review link and feedback}{10}{10} \\
+\ganttbar[name=t10x2]{10.2 Revisions}{10}{10} \\
+\ganttbar[name=t10x3]{10.3 Final review and signing}{11}{11} \\
+\ganttmilestone[name=t10x4]{M6 Acceptance signed}{11} \\
+\ganttgroup[name=g11]{11 Release and handover}{12}{13} \\
+\ganttbar[name=t11x1]{11.1 Release to live URL}{12}{12} \\
+\ganttbar[name=t11x2]{11.2 Update guide}{12}{12} \\
+\ganttbar[name=t11x3]{11.3 Final Lighthouse check}{12}{12} \\
+\ganttmilestone[name=t11x4]{M7 Version released}{12} \\
+\ganttbar[name=t11x5]{11.5 Handover meeting}{13}{13} \\
+\ganttgroup[name=g12]{12 Monitoring and reporting}{1}{13} \\
+\ganttbar[name=t12x1]{12.1 Progress update 1}{8}{8} \\
+\ganttbar[name=t12x2]{12.2 Progress update 2}{11}{11} \\
+\ganttbar[name=t12x3]{12.3 Issue log and change control}{1}{13} \\
+\ganttgroup[name=g13]{13 Closure and report}{13}{14} \\
+\ganttbar[name=t13x1]{13.1 Planned vs actual budget}{13}{13} \\
+\ganttbar[name=t13x2]{13.2 Lessons and archive index}{14}{14} \\
+\ganttbar[name=t13x3]{13.3 Report, evidence, submit}{14}{14} \\
+\ganttmilestone[name=t13x4]{M8 Final submission}{14}
+% ---- dependency links ----
+\ganttlink{t1x1}{t1x3}
+\ganttlink{t1x2}{t1x3}
+\ganttlink{t1x2}{t2x1}
+\ganttlink{t1x2}{t2x2}
+\ganttlink{t2x1}{t2x3}
+\ganttlink{t2x2}{t2x3}
+\ganttlink{t1x1}{t3x1}
+\ganttlink{t1x1}{t3x2}
+\ganttlink{t3x1}{t3x3}
+\ganttlink{t3x2}{t3x4}
+\ganttlink{t3x3}{t3x4}
+\ganttlink{t3x4}{t4x1}
+\ganttlink{t2x3}{t5x1}
+\ganttlink{t3x4}{t5x1}
+\ganttlink{t4x1}{t6x1}
+\ganttlink{t5x1}{t6x1}
+\ganttlink{t6x1}{t6x2}
+\ganttlink{t6x1}{t7x1}
+\ganttlink{t7x1}{t7x2}
+\ganttlink{t6x2}{t8x1}
+\ganttlink{t7x2}{t8x2}
+\ganttlink{t8x1}{t8x2}
+\ganttlink{t8x2}{t8x3}
+\ganttlink{t8x3}{t9x1}
+\ganttlink{t8x3}{t9x2}
+\ganttlink{t8x3}{t9x3}
+\ganttlink{t9x1}{t9x4}
+\ganttlink{t9x2}{t9x4}
+\ganttlink{t9x3}{t9x4}
+\ganttlink{t9x4}{t10x1}
+\ganttlink[link type=s-s]{t10x1}{t10x2}
+\ganttlink{t10x2}{t10x3}
+\ganttlink{t10x3}{t10x4}
+\ganttlink{t10x4}{t11x1}
+\ganttlink{t10x4}{t11x2}
+\ganttlink{t10x4}{t11x3}
+\ganttlink{t11x1}{t11x4}
+\ganttlink{t11x3}{t11x4}
+\ganttlink{t11x4}{t11x5}
+\ganttlink{t11x2}{t11x5}
+\ganttlink{t7x2}{t12x1}
+\ganttlink{t10x2}{t12x2}
+\ganttlink{t11x4}{t13x1}
+\ganttlink{t13x1}{t13x2}
+\ganttlink{t13x1}{t13x3}
+\ganttlink{t13x2}{t13x4}
+\ganttlink{t13x3}{t13x4}
+\end{ganttchart}
+\par\vspace{0.2cm}
+{\small Figure: Baseline Gantt chart (version 1.0) with dependencies and milestones.}
+\end{center}
+
+\clearpage
+\subsection{Budget}
+The budget is itemised in Ugandan Shillings (UGX) and is limited to the small cash costs of data, transport and printing. Hosting, the contact service and development tools use free tiers, and no domain is purchased, so those lines are recorded at zero to show that they were considered. A contingency reserve of 15\% of the estimated costs is added to cover extra transport or data if work or meetings run late.
+
+\begin{small}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}p{0.8cm}p{4.8cm}p{0.8cm}p{1.4cm}p{1.5cm}X@{}}
+\toprule
+\textbf{Ref} & \textbf{Item} & \textbf{Qty} & \textbf{Unit cost} & \textbf{Planned} & \textbf{Basis and assumption} \\
+\midrule
+B1 & Data bundles for internet access & 14 & 3,000 & 42,000 & UGX 3,000 per day for 14 days; own modem and phone \\
+B2 & Transport to sponsor meetings (kickoff, acceptance, handover) & 3 & 5,000 & 15,000 & UGX 5,000 per round trip; three planned meetings \\
+B3 & Printing of acceptance form, handover record and update guide & 1 & 5,000 & 5,000 & One printed set before the acceptance meeting \\
+B4 & Hosting (free tier) & 1 & 0 & 0 & GitHub Pages or Netlify free tier is sufficient \\
+B5 & Contact or form service (free tier) & 1 & 0 & 0 & Free-tier limits confirmed on Day~4 \\
+B6 & Domain name & 1 & 0 & 0 & Not purchased; a free subdomain is used \\
+\midrule
+ & \textbf{Subtotal of estimated costs} & & & \textbf{62,000} & \\
+C1 & Contingency reserve (15\%) & & & 9,300 & 15\% of the subtotal, rounded to the nearest shilling \\
+\midrule
+ & \textbf{Total project budget} & & & \textbf{71,300} & \\
+\bottomrule
+\end{tabularx}
+\end{small}
+
+\vspace{0.3cm}
+The planned spending is spread over the 14 days as shown below, so that actual expenditure can be compared with the baseline at each progress update. Data bundles are spent evenly each day, transport falls on the three meeting days (1, 11 and 13) and printing on Day~10 ahead of the acceptance meeting. The contingency is not included in these figures because it is released only through change control.
+
+\begin{center}
+\begin{scriptsize}
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}l*{14}{r}@{}}
+\toprule
+\textbf{Day} & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 & 13 & 14 \\
+\midrule
+Planned daily & 8,000 & 3,000 & 3,000 & 3,000 & 3,000 & 3,000 & 3,000 & 3,000 & 3,000 & 8,000 & 8,000 & 3,000 & 8,000 & 3,000 \\
+Cumulative & 8,000 & 11,000 & 14,000 & 17,000 & 20,000 & 23,000 & 26,000 & 29,000 & 32,000 & 40,000 & 48,000 & 51,000 & 59,000 & 62,000 \\
+\bottomrule
+\end{tabular}
+\end{scriptsize}
+\end{center}
+
+\textbf{Non-cash contributions.} The project also relies on the project manager's own laptop and smartphone, free software (VS Code, Git, GitHub, Google Lighthouse, Figma or paper wireframes and Overleaf), the sponsor's time for the kickoff, content, review, acceptance and handover, and the time of a few chapter members for the usability test. None of these is costed in the budget. The project manager's own time is planned at 82 hours, for which no wage is charged.
+
+\textbf{Budget assumptions.} All figures are estimates made at baseline, and no price changes are assumed during the 14 days. No purchases or agreements are made on behalf of the chapter, so there are no payments to suppliers, and the project manager meets the small cash costs personally without expecting reimbursement. Any use of the contingency must be recorded in the issue and change log with its reason and effect on the budget, and any unspent contingency is reported as such at closure.

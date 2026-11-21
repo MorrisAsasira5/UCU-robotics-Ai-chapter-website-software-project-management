@@ -1,0 +1,148 @@
+\documentclass[11pt,a4paper]{article}
+
+% ============================================================
+%  Work Breakdown Structure (WBS) - standalone, compile with pdfLaTeX
+% ============================================================
+\usepackage[margin=2.2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage[edges]{forest}
+\usepackage[hidelinks]{hyperref}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\renewcommand{\arraystretch}{1.25}
+
+\begin{document}
+
+\section*{Work Breakdown Structure}
+\textbf{Project:} Design, Build and Handover of an Informational Website for the UCU Robotics and AI Chapter
+
+\subsection*{Overview}
+The work breakdown structure (WBS) is deliverable-based. The whole project is divided into thirteen work packages, which exceeds the minimum of eight required. Each work package ends in a named, checkable deliverable, and each is divided into numbered activities that are scheduled individually in the project schedule. Work packages 1 to 11 produce the website and its handover, and work packages 12 and 13 cover monitoring and closure, which the project must also deliver. Milestones are zero-duration markers and are therefore shown in the schedule rather than here.
+
+\subsection*{WBS Diagram}
+\begin{center}
+\begin{forest}
+  for tree={
+    font=\footnotesize,
+    grow'=0,
+    child anchor=west,
+    parent anchor=south,
+    anchor=west,
+    calign=first,
+    inner xsep=3pt,
+    inner ysep=0.8pt,
+    s sep=1pt,
+    edge path={
+      \noexpand\path [draw, \forestoption{edge}]
+      (!u.south west) +(6pt,0) |- (.child anchor) \forestoption{edge label};
+    },
+    before typesetting nodes={
+      if n=1
+        {insert before={[,phantom]}}
+        {}
+    },
+    fit=band,
+    before computing xy={l=12pt},
+  }
+[\textbf{0 Informational website for the UCU Robotics and AI Chapter}
+  [\textbf{1 Project Initiation and Approval}
+    [1.1 Finalise charter and obtain approvals]
+    [1.2 Hold kickoff meeting with sponsor]
+  ]
+  [\textbf{2 Requirements and Content Pack}
+    [2.1 Record requirements and agree page list]
+    [2.2 Collect and check content from sponsor]
+  ]
+  [\textbf{3 Planning Baseline}
+    [3.1 Stakeholder register and engagement plan]
+    [{3.2 WBS, schedule and budget}]
+    [{3.3 Risk register, communication plan and quality criteria}]
+  ]
+  [\textbf{4 Environment and Hosting}
+    [4.1 Create repository and set up free hosting]
+  ]
+  [\textbf{5 Design}
+    [5.1 Draw wireframes for every page]
+  ]
+  [\textbf{6 Build: Home and About}
+    [6.1 Build shared template and Home page]
+    [6.2 Build About page]
+  ]
+  [\textbf{7 Build: Sessions and Contact}
+    [7.1 Build Sessions page with editable block]
+    [7.2 Build Contact page and test contact mechanism]
+  ]
+  [\textbf{8 Gallery and Optimisation}
+    [8.1 Build Gallery page]
+    [8.2 Responsive polish and image optimisation]
+  ]
+  [\textbf{9 Testing and Quality Assurance}
+    [{9.1 Internal QA: links, spelling and two-device mobile test}]
+    [9.2 Lighthouse tests and fixes]
+    [9.3 Usability test with chapter members]
+  ]
+  [\textbf{10 Review, Revision and Acceptance}
+    [10.1 Send review link and collect sponsor feedback]
+    [10.2 Apply one round of revisions]
+    [10.3 Sponsor final review and signed acceptance]
+  ]
+  [\textbf{11 Release and Handover}
+    [11.1 Release final accepted version to live URL]
+    [11.2 Write one-page update guide]
+    [11.3 Final Lighthouse run and quality check]
+    [11.5 Handover meeting and signed handover record]
+  ]
+  [\textbf{12 Monitoring and Reporting}
+    [12.1 Progress update 1 (actual versus baseline)]
+    [12.2 Progress update 2 (actual versus baseline)]
+    [{12.3 Maintain issue log, risk review and change control}]
+  ]
+  [\textbf{13 Closure and Report}
+    [13.1 Compile planned-versus-actual budget]
+    [13.2 Write lessons learned and archive index]
+    [13.3 Assemble report and evidence folder; submit]
+  ]
+]
+\end{forest}
+\end{center}
+
+\clearpage
+\subsection*{WBS Dictionary}
+Each work package is listed with its deliverable and the criterion used to accept it as complete.
+
+\begin{small}
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}p{0.9cm}p{4cm}p{5.6cm}p{5.1cm}@{}}
+\toprule
+\textbf{Code} & \textbf{Work package} & \textbf{Deliverable} & \textbf{Acceptance criterion} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Code} & \textbf{Work package} & \textbf{Deliverable} & \textbf{Acceptance criterion} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+1 & Project Initiation and Approval & Approved project charter and kickoff record & Charter approved in writing by the lecturer and sponsor; kickoff notes saved \\
+2 & Requirements and Content Pack & Approved content pack: page list, text, logo, photographs and consent confirmation & Sponsor confirms the content in writing; every photograph has consent \\
+3 & Planning Baseline & Baseline v1.0: stakeholder register, work breakdown structure, schedule, budget, risk register, communication plan and quality criteria & All documents complete and consistent; baseline file saved as \texttt{baseline\_v1.0} \\
+4 & Environment and Hosting & Working repository and free hosting environment & A test page is reachable at the hosting address \\
+5 & Design & Wireframe set covering every page & One wireframe per agreed page, kept as dated evidence \\
+6 & Build: Home and About & Home page and About page with a shared layout & Pages committed and display correctly on phone and computer using approved content \\
+7 & Build: Sessions and Contact & Sessions page with an editable upcoming-sessions block, and Contact page & Block can be edited by following the guide; contact mechanism test passes \\
+8 & Gallery and Optimisation & Gallery page and an optimised, responsive site & Every image under 200~KB; layout correct on two devices \\
+9 & Testing and Quality Assurance & Quality assurance record: QA checklist, Lighthouse reports and usability test results & Lighthouse mobile at least 85, performance at least 80, accessibility at least 90; no broken links \\
+10 & Review, Revision and Acceptance & Signed acceptance form & Sponsor approves 100\% of page content; one revision round logged \\
+11 & Release and Handover & Released website, one-page update guide and signed handover record & Final version live; sponsor can update the sessions block unaided \\
+12 & Monitoring and Reporting & Two progress updates and the issue log & Two dated updates compare actual with the baseline schedule and budget; issue log maintained throughout \\
+13 & Closure and Report & Final report, planned-versus-actual budget, lessons learned and archive index & Submission checklist complete; evidence folder dated and indexed \\
+\end{longtable}
+\end{small}
+
+\end{document}
